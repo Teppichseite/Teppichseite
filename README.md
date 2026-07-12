@@ -13,6 +13,7 @@ I'm a software engineer based around Munich, building tools for SteamOS and the 
 
 - **[HandheldExp](https://github.com/Teppichseite/HandheldExp)** — An in-game menu for ES-DE on Android. Probably my most complex project.
 - **[pm-wrapper](https://github.com/Teppichseite/pm-wrapper)** — An additional layer for persistent memory applications. Source code of my thesis.
+- **[secure-http-mcp](https://github.com/Teppichseite/secure-http-mcp)** — Fine-grained MCP HTTP executor for autonomous agents.
 
 ### 🛠️ Utilities
 
