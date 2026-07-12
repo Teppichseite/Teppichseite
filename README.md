@@ -12,7 +12,7 @@ I'm a software engineer based around Munich, building tools for SteamOS and the 
 ### 🔬 Research and Experiments
 
 - **[HandheldExp](https://github.com/Teppichseite/HandheldExp)** — An in-game menu for ES-DE on Android. Probably my most complex project.
-- **[PmWrapper](https://github.com/Teppichseite/PmWrapper)** — An additional layer for persistent memory applications. Source code of my thesis.
+- **[pm-wrapper](https://github.com/Teppichseite/pm-wrapper)** — An additional layer for persistent memory applications. Source code of my thesis.
 
 ### 🛠️ Utilities
 
