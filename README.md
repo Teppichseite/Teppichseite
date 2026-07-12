@@ -1,6 +1,6 @@
 ## 📃 About
 
-![Static Badge](https://img.shields.io/badge/RetroDECK-Developer_Community-green) ![Static Badge](https://img.shields.io/badge/Decky_Loader-Plugin_Developer_(Store)-green)
+![Static Badge](https://img.shields.io/badge/RetroDECK-Developer_Community-green)&nbsp;&nbsp;&nbsp;&nbsp;![Static Badge](https://img.shields.io/badge/Decky_Loader-Plugin_Developer_(Store)-green)
 
 I'm a software engineer based around Munich, building tools for SteamOS and the emulation ecosystem — with a keen interest in emerging and experimental fields.
 
